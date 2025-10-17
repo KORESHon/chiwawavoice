@@ -43,4 +43,4 @@ assignees: ''
 ---
 
 **Credit Attribution:**  
-Based on [ChiwawaVoice](https://github.com/yourusername/chiwawavoice) by ebluffy
+Based on [ChiwawaVoice](https://github.com/KORESHon/chiwawavoice) by ebluffy

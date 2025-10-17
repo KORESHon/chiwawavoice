@@ -13,7 +13,7 @@ Instead of contributing directly, create your own improved version:
 ```bash
 # Fork the repository on GitHub
 # Clone your fork
-git clone https://github.com/yourusername/chiwawavoice.git
+git clone https://github.com/KORESHon/chiwawavoice.git
 cd chiwawavoice
 
 # Make your improvements
@@ -48,7 +48,7 @@ When creating forks or derivatives:
 3. Link to the original repository
 4. Mention in your README:
    ```markdown
-   Based on [ChiwawaVoice](https://github.com/yourusername/chiwawavoice) by ebluffy
+   Based on [ChiwawaVoice](https://github.com/KORESHon/chiwawavoice) by ebluffy
    ```
 
 ## Code of Conduct

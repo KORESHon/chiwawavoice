@@ -56,7 +56,7 @@ Discord → Voice output
 ## Быстрый старт
 
 ```bash
-git clone https://github.com/yourusername/chiwawavoice
+git clone https://github.com/KORESHon/chiwawavoice
 cd chiwawavoice
 python -m venv venv
 .\venv\Scripts\Activate.ps1
@@ -101,7 +101,7 @@ python main.py
 ## Кредиты
 
 **Автор идеи:** ebluffy  
-**Разработано с помощью:** ChatGPT (GPT-4o)  
+**Разработано с помощью:** Claude Sonnet 4.5
 **Год:** 2025  
 **Лицензия:** MIT
 
@@ -141,7 +141,7 @@ python main.py
 ~3-4с ответ на RTX 4050
 MIT лицензия, форки welcome!
 
-https://github.com/yourusername/chiwawavoice
+https://github.com/KORESHon/chiwawavoice
 
 #AI #Discord #OpenSource #ML #Python
 ```
