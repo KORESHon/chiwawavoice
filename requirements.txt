@@ -1,0 +1,55 @@
+# ===================================
+# Discord (py-cord with voice support)
+# ===================================
+py-cord[voice]>=2.4.0
+PyNaCl==1.5.0
+
+# ===================================
+# Speech-to-Text (CPU optimized)
+# ===================================
+faster-whisper==1.0.3        # Faster than openai-whisper
+# Alternative: openai-whisper==20231117
+
+# ===================================
+# Large Language Model (GPU)
+# ===================================
+llama-cpp-python>=0.3.16     # Install with: CMAKE_ARGS="-DLLAMA_CUBLAS=on" pip install llama-cpp-python
+huggingface-hub==0.20.0      # For model downloads
+
+# ===================================
+# Text-to-Speech (CPU)
+# ===================================
+torch>=2.1.0
+torchaudio>=2.1.0
+omegaconf==2.3.0
+
+# ===================================
+# Web Tools (No API keys needed!)
+# ===================================
+duckduckgo-search==4.1.1     # Web search
+wikipedia==1.4.0             # Wikipedia search
+requests==2.31.0             # HTTP requests
+beautifulsoup4==4.12.2       # HTML parsing (optional)
+
+# ===================================
+# Voice Activity Detection
+# ===================================
+silero-vad>=5.1.2            # Voice detection (используем новую версию)
+webrtcvad==2.0.10            # Alternative VAD
+
+# ===================================
+# Audio Processing
+# ===================================
+soundfile==0.12.1            # Audio file I/O
+# NumPy (ДОЛЖЕН БЫТЬ < 2.0 для совместимости с scipy)
+numpy<2.0,>=1.21.6
+pydub==0.25.1                # Audio manipulation
+scipy==1.11.4                # For audio speed changing
+
+# ===================================
+# Utilities
+# ===================================
+python-dotenv==1.0.0         # .env file support
+aiohttp==3.9.0               # Async HTTP
+psutil==5.9.6                # System monitoring
+colorama==0.4.6              # Colored terminal output
